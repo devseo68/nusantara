@@ -1,13 +1,16 @@
 {
   "articles": [
     {
-      "id": 1,
-      "tag": "Keamanan Digital",
-      "title": "Keamanan Digital di 2026: Fondasi yang Wajib Dikuasai",
-      "excerpt": "Dari password manager hingga autentikasi dua faktor, ini panduan dasar membangun pertahanan digital pribadi di era serba terhubung.",
-      "author": "Rina Prasetyo",
-      "avatar": "RP",
-      "date": "10 Des 2026"
+      
+    "id": 1,
+    "tag": "Keamanan Digital",
+    "title": "Keamanan Digital di 2026: Fondasi yang Wajib Dikuasai",
+    "excerpt": "Dari password manager hingga autentikasi dua faktor...",
+    "author": "Rina Prasetyo",
+    "avatar": "RP",
+    "date": "10 Des 2026",
+    "content": "<p>Keamanan digital bukan lagi pilihan, melainkan kebutuhan dasar...</p><h2>1. Gunakan Password Manager</h2><p>...</p><h2>2. Aktifkan Autentikasi Dua Faktor</h2><p>...</p>"
+
     },
     {
       "id": 2,
@@ -30,7 +33,7 @@
     {
       "id": 4,
       "tag": "Transaksi Aman",
-      "title": "Cara Bertransaksi Aman di Tahun 2026",
+      "title": "Cara Bertransaksi Aman di Tahun 2027",
       "excerpt": "Verifikasi merchant, gunakan virtual card, dan waspadai QR code palsu. Panduan lengkap menjaga keamanan transaksi digital Anda.",
       "author": "Andi Wijaya",
       "avatar": "AW",
