@@ -229,19 +229,19 @@
 
         // render semua kartu artikel
         grid.innerHTML = articles.map(article => `
-          <article class="card">
-            <div class="card-tag">${escapeHtml(article.tag)}</div>
-            <h2><a href="#">${escapeHtml(article.title)}</a></h2>
-            <p class="excerpt">${escapeHtml(article.excerpt)}</p>
-            <div class="meta">
-              <span class="author">
-                <span class="avatar">${escapeHtml(article.avatar)}</span>
-                ${escapeHtml(article.author)}
-              </span>
-              <span class="date">${escapeHtml(article.date)}</span>
-            </div>
-          </article>
-        `).join('');
+            <article class="card">
+                <div class="card-tag">${escapeHtml(article.tag)}</div>
+                <h2><a href="article.html?id=${encodeURIComponent(article.id)}">${escapeHtml(article.title)}</a></h2>
+                <p class="excerpt">${escapeHtml(article.excerpt)}</p>
+                <div class="meta">
+                <span class="author">
+                    <span class="avatar">${escapeHtml(article.avatar)}</span>
+                    ${escapeHtml(article.author)}
+                </span>
+                <span class="date">${escapeHtml(article.date)}</span>
+                </div>
+            </article>
+            `).join('');
 
         countBadge.textContent = `✷ ${articles.length} artikel`;
       } catch (err) {
