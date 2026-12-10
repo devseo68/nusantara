@@ -1,0 +1,58 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "tag": "Keamanan Digital",
+      "title": "Keamanan Digital di 2026: Fondasi yang Wajib Dikuasai",
+      "excerpt": "Dari password manager hingga autentikasi dua faktor, ini panduan dasar membangun pertahanan digital pribadi di era serba terhubung.",
+      "author": "Rina Prasetyo",
+      "avatar": "RP",
+      "date": "10 Des 2026"
+    },
+    {
+      "id": 2,
+      "tag": "Anti-Fraud",
+      "title": "Cara Menghindari Fraud: Kenali Pola Penipuan Sebelum Kena",
+      "excerpt": "Pelajari tanda-tanda umum penipuan digital, mulai dari tekanan waktu, permintaan OTP, hingga tautan mencurigakan yang menyamar sebagai institusi resmi.",
+      "author": "Budi Santoso",
+      "avatar": "BS",
+      "date": "8 Des 2026"
+    },
+    {
+      "id": 3,
+      "tag": "Online Scam",
+      "title": "Jenis-Jenis Online Scam yang Marak di 2026",
+      "excerpt": "Phishing, smishing, vishing, investasi bodong, hingga romance scam — pahami modusnya agar tidak menjadi korban berikutnya.",
+      "author": "Maya Lestari",
+      "avatar": "ML",
+      "date": "5 Des 2026"
+    },
+    {
+      "id": 4,
+      "tag": "Transaksi Aman",
+      "title": "Cara Bertransaksi Aman di Tahun 2026",
+      "excerpt": "Verifikasi merchant, gunakan virtual card, dan waspadai QR code palsu. Panduan lengkap menjaga keamanan transaksi digital Anda.",
+      "author": "Andi Wijaya",
+      "avatar": "AW",
+      "date": "2 Des 2026"
+    },
+    {
+      "id": 5,
+      "tag": "Akses Aman",
+      "title": "Cara Akses Website dengan Aman: Cek HTTPS hingga DNS",
+      "excerpt": "Pastikan koneksi terenkripsi, periksa sertifikat SSL, dan gunakan DNS yang aman untuk mengurangi risiko intersepsi data saat browsing.",
+      "author": "Siti Rahmawati",
+      "avatar": "SR",
+      "date": "28 Nov 2026"
+    },
+    {
+      "id": 6,
+      "tag": "Perlindungan Data",
+      "title": "Cara Lindungi Data Pribadi di Tahun 2027",
+      "excerpt": "Enkripsi perangkat, audit izin aplikasi, dan minimalkan jejak digital. Strategi proaktif melindungi data di tengah regulasi yang makin ketat.",
+      "author": "Dimas Pratama",
+      "avatar": "DP",
+      "date": "25 Nov 2026"
+    }
+  ]
+}

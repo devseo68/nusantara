@@ -1,19 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>insight · article homepage</title>
-  <!-- Google Font & simple modern reset -->
+  <title>insight · artikel keamanan digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
       background: #f8fafc;
@@ -26,12 +21,8 @@
       min-height: 100vh;
     }
 
-    .homepage {
-      max-width: 1280px;
-      width: 100%;
-    }
+    .homepage { max-width: 1280px; width: 100%; }
 
-    /* header section */
     .header {
       margin-bottom: 2.5rem;
       display: flex;
@@ -72,14 +63,12 @@
       border: 1px solid #e9eef3;
     }
 
-    /* article grid */
     .article-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 1.8rem;
     }
 
-    /* card */
     .card {
       background: #ffffff;
       border-radius: 24px;
@@ -127,9 +116,7 @@
       transition: color 0.15s;
     }
 
-    .card h2 a:hover {
-      color: #2563eb;
-    }
+    .card h2 a:hover { color: #2563eb; }
 
     .excerpt {
       font-size: 0.95rem;
@@ -151,16 +138,11 @@
       font-weight: 500;
     }
 
-    .author {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
+    .author { display: flex; align-items: center; gap: 0.4rem; }
 
     .avatar {
       width: 22px;
       height: 22px;
-      background: #b9d3f0;
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
@@ -172,11 +154,7 @@
       background: linear-gradient(145deg, #c9dff5, #b2cce9);
     }
 
-    .date {
-      display: flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
+    .date { display: flex; align-items: center; gap: 0.3rem; }
 
     .date::before {
       content: "•";
@@ -185,7 +163,6 @@
       margin-right: 0.15rem;
     }
 
-    /* subtle footer / page note */
     .page-note {
       margin-top: 3rem;
       text-align: center;
@@ -195,114 +172,94 @@
       padding-top: 1.8rem;
     }
 
-    /* responsive spacing adjustments */
+    .loading, .error {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 3rem;
+      color: #64748b;
+      font-size: 1rem;
+    }
+
+    .error { color: #b91c1c; }
+
     @media (max-width: 640px) {
       body { padding: 1.5rem 1rem; }
       .header h1 { font-size: 1.8rem; }
       .article-grid { gap: 1.2rem; }
       .card { padding: 1.4rem 1.2rem; }
     }
-
-    /* empty state not needed but adds polish */
-    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; }
   </style>
 </head>
 <body>
   <main class="homepage">
-    <!-- page header -->
     <header class="header">
       <h1>
         insight 
-        <span>articles</span>
+        <span>keamanan digital</span>
       </h1>
-      <div class="badge">✷ 6 fresh reads</div>
+      <div class="badge" id="article-count">memuat artikel…</div>
     </header>
 
-    <!-- article listing grid -->
-    <div class="article-grid">
-      <!-- article 1 -->
-      <article class="card">
-        <div class="card-tag">Design</div>
-        <h2><a href="#">Minimalism in modern UI: beyond white space</a></h2>
-        <p class="excerpt">How restraint, rhythm and contrast create interfaces that feel effortless — and why less isn’t always more when done wrong.</p>
-        <div class="meta">
-          <span class="author">
-            <span class="avatar">JD</span> J. Diaz
-          </span>
-          <span class="date">Apr 12</span>
-        </div>
-      </article>
-
-      <!-- article 2 -->
-      <article class="card">
-        <div class="card-tag">Development</div>
-        <h2><a href="#">The quiet return of static site generators</a></h2>
-        <p class="excerpt">Frameworks are embracing simplicity again. We look at why developers are choosing pre-rendered content over server components.</p>
-        <div class="meta">
-          <span class="author">
-            <span class="avatar">MC</span> Mira Chen
-          </span>
-          <span class="date">Apr 10</span>
-        </div>
-      </article>
-
-      <!-- article 3 -->
-      <article class="card">
-        <div class="card-tag">Product</div>
-        <h2><a href="#">Building a homepage that respects attention</a></h2>
-        <p class="excerpt">Design patterns that inform without overwhelming — a practical look at hierarchy, density, and the art of letting content breathe.</p>
-        <div class="meta">
-          <span class="author">
-            <span class="avatar">TW</span> T. Wells
-          </span>
-          <span class="date">Apr 8</span>
-        </div>
-      </article>
-
-      <!-- article 4 -->
-      <article class="card">
-        <div class="card-tag">AI</div>
-        <h2><a href="#">Small language models are eating the edge</a></h2>
-        <p class="excerpt">From phones to microcontrollers: why efficient, specialized models are becoming the default for real‑time intelligence.</p>
-        <div class="meta">
-          <span class="author">
-            <span class="avatar">RK</span> R. Kapoor
-          </span>
-          <span class="date">Apr 5</span>
-        </div>
-      </article>
-
-      <!-- article 5 -->
-      <article class="card">
-        <div class="card-tag">Culture</div>
-        <h2><a href="#">The rise of the digital garden</a></h2>
-        <p class="excerpt">Forget chronological feeds. A new generation of writers is cultivating interconnected notes, wikis, and evergreen essays.</p>
-        <div class="meta">
-          <span class="author">
-            <span class="avatar">SL</span> Sophie Lin
-          </span>
-          <span class="date">Apr 2</span>
-        </div>
-      </article>
-
-      <!-- article 6 -->
-      <article class="card">
-        <div class="card-tag">Tools</div>
-        <h2><a href="#">CSS container queries are finally here</a></h2>
-        <p class="excerpt">Component‑level responsive design is changing how we think about breakpoints — with practical examples and fallbacks.</p>
-        <div class="meta">
-          <span class="author">
-            <span class="avatar">AG</span> Alex Gómez
-          </span>
-          <span class="date">Mar 30</span>
-        </div>
-      </article>
+    <div class="article-grid" id="article-grid">
+      <div class="loading">Memuat artikel…</div>
     </div>
 
-    <!-- subtle footer note (optional, keeps homepage feeling complete) -->
     <div class="page-note">
-      <span>✶ curated articles — updated weekly</span>
+      <span>✶ artikel keamanan digital — diperbarui berkala</span>
     </div>
   </main>
+
+  <script>
+    (async function loadArticles() {
+      const grid = document.getElementById('article-grid');
+      const countBadge = document.getElementById('article-count');
+
+      try {
+        const response = await fetch('articles.json');
+        if (!response.ok) throw new Error('Gagal memuat articles.json');
+
+        const data = await response.json();
+        const articles = data.articles;
+
+        if (!articles || articles.length === 0) {
+          grid.innerHTML = '<div class="loading">Belum ada artikel.</div>';
+          countBadge.textContent = '0 artikel';
+          return;
+        }
+
+        // render semua kartu artikel
+        grid.innerHTML = articles.map(article => `
+          <article class="card">
+            <div class="card-tag">${escapeHtml(article.tag)}</div>
+            <h2><a href="#">${escapeHtml(article.title)}</a></h2>
+            <p class="excerpt">${escapeHtml(article.excerpt)}</p>
+            <div class="meta">
+              <span class="author">
+                <span class="avatar">${escapeHtml(article.avatar)}</span>
+                ${escapeHtml(article.author)}
+              </span>
+              <span class="date">${escapeHtml(article.date)}</span>
+            </div>
+          </article>
+        `).join('');
+
+        countBadge.textContent = `✷ ${articles.length} artikel`;
+      } catch (err) {
+        console.error(err);
+        grid.innerHTML = `<div class="error">Gagal memuat artikel: ${escapeHtml(err.message)}</div>`;
+        countBadge.textContent = 'error';
+      }
+    })();
+
+    // fungsi sederhana untuk mencegah XSS saat menyisipkan teks dari JSON
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+  </script>
 </body>
 </html>
