@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nusantara88 - Keamanan Digital Informasi 2027</title>
+  <meta name="description" content="Pentingnya mengetahui keamanan digital di era sekarang ini. Berbagai ancaman cyber bisa merugikan kita baik secara materil dan imateril." />
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://naik-kepuncak-google.netlify.app">
+  <link rel="alternate" hreflang="x-default">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="data/style-home.css" >
+</head>
+<body>
+  <main class="homepage">
+    <header class="header">
+      <h1>
+        insight 
+        <span>keamanan digital</span>
+      </h1>
+      <div class="badge" id="article-count">memuat artikel…</div>
+    </header>
+
+    <div class="article-grid" id="article-grid">
+      <div class="loading">Memuat artikel…</div>
+    </div>
+
+    <div class="page-note">
+      <span>✶ artikel keamanan digital — diperbarui berkala</span>
+    </div>
+  </main>
+
+  <script>
+    (async function loadArticles() {
+      const grid = document.getElementById('article-grid');
+      const countBadge = document.getElementById('article-count');
+
+      try {
+        const response = await fetch('articles.json');
+        if (!response.ok) throw new Error('Gagal memuat articles.json');
+
+        const data = await response.json();
+        const articles = data.articles;
+
+        if (!articles || articles.length === 0) {
+          grid.innerHTML = '<div class="loading">Belum ada artikel.</div>';
+          countBadge.textContent = '0 artikel';
+          return;
+        }
+
+        // render semua kartu artikel
+        grid.innerHTML = articles.map(article => `
+            <article class="card">
+                <div class="card-tag">${escapeHtml(article.tag)}</div>
+                <h2><a href="article.html?id=${encodeURIComponent(article.id)}">${escapeHtml(article.title)}</a></h2>
+                <p class="excerpt">${escapeHtml(article.excerpt)}</p>
+                <div class="meta">
+                <span class="author">
+                    <span class="avatar">${escapeHtml(article.avatar)}</span>
+                    ${escapeHtml(article.author)}
+                </span>
+                <span class="date">${escapeHtml(article.date)}</span>
+                </div>
+            </article>
+            `).join('');
+
+        countBadge.textContent = `✷ ${articles.length} artikel`;
+      } catch (err) {
+        console.error(err);
+        grid.innerHTML = `<div class="error">Gagal memuat artikel: ${escapeHtml(err.message)}</div>`;
+        countBadge.textContent = 'error';
+      }
+    })();
+
+    // fungsi sederhana untuk mencegah XSS saat menyisipkan teks dari JSON
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+  </script>
+</body>
+</html>

@@ -54,7 +54,7 @@
         grid.innerHTML = articles.map(article => `
             <article class="card">
                 <div class="card-tag">${escapeHtml(article.tag)}</div>
-                <h2><a href="article.html?id=${encodeURIComponent(article.id)}">${escapeHtml(article.title)}</a></h2>
+                <h2><a href="${encodeURIComponent(article.url)}">${escapeHtml(article.title)}</a></h2>
                 <p class="excerpt">${escapeHtml(article.excerpt)}</p>
                 <div class="meta">
                 <span class="author">
