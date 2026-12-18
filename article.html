@@ -246,7 +246,7 @@
 
     <!-- footer -->
     <div class="page-note">
-      <span>✶ artikel keamanan digital — diperbarui berkala</span>
+      <span>The Nusantara88 Daily — Diperbarui Berkala</span>
     </div>
   </main>
 
@@ -283,13 +283,13 @@
         }
 
         // update judul dokumen
-        document.title = `insight · ${article.title}`;
+        document.title = `${article.title} - The Nusantara88 Daily`;
 
         // render halaman artikel
         root.innerHTML = `
           <article class="article">
             <div class="card-tag">${escapeHtml(article.tag)}</div>
-            <h1>${escapeHtml(article.title)}</h1>
+            <h1><a href="${encodeURIComponent(article.url)}">${escapeHtml(article.title)}</a></h1>
             <div class="meta">
               <span class="author">
                 <span class="avatar">${escapeHtml(article.avatar)}</span>
